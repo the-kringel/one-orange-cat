@@ -1,0 +1,31 @@
+{
+  "name": "one-orange-cat",
+  "version": "0.2.0",
+  "description": "An orange pixel cat on Claude Code's prompt that reacts to what Claude is doing (19 animated states), plus the cat crew: every subagent and side session as an orange cat, by model and effort.",
+  "author": {
+    "name": "the-kringel"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/the-kringel/one-orange-cat",
+  "repository": "https://github.com/the-kringel/one-orange-cat",
+  "keywords": [
+    "mascot",
+    "companion",
+    "cat",
+    "pixel-art",
+    "mod"
+  ],
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "crewPane": {
+      "type": "string",
+      "title": "Open the cat crew pane",
+      "description": "yes: open it when the first worker starts; no: only with /cat-crew",
+      "default": "yes",
+      "options": [
+        "yes",
+        "no"
+      ]
+    }
+  }
+}

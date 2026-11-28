@@ -1,0 +1,11 @@
+{
+  "name": "one-orange-cat",
+  "owner": { "name": "the-kringel" },
+  "plugins": [
+    {
+      "name": "one-orange-cat",
+      "source": "./",
+      "description": "An orange pixel cat that sits on Claude Code's prompt and reacts to what Claude is doing: 19 animated states."
+    }
+  ]
+}
